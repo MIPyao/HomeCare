@@ -1,0 +1,64 @@
+{
+    "pages" : [
+		{
+		    "path" : "pages/login/login",
+		    "style" : {}
+		},
+		{
+		    "path" : "pages/user/userInfo",
+		    "style" : {}
+		},
+		{
+		    "path" : "pages/consultation/consultation",
+		    "style" : {}
+		},
+		
+		{
+		    "path" : "pages/event/event",
+		    "style" : {}
+		},
+		{
+		    "path" : "pages/nurse/nurse",
+		    "style" : {}
+		},
+		{
+		    "path" : "pages/careworker/careworker",
+		    "style" : {}
+		},
+		{
+		    "path" : "pages/careworker/housekeeping",
+		    "style" : {}
+		},
+		{
+		    "path" : "pages/careworker/deliver",
+		    "style" : {}
+		},
+		{
+		    "path" : "pages/nurse/list",
+		    "style" : {}
+		},
+        {
+            "path" : "pages/role/role",
+            "style" : {}
+        },
+        {
+            "path" : "pages/index/index",
+            "style" : {}
+        },
+		{
+		    "path" : "pages/qrCode/qrCode",
+		    "style" : {}
+		},
+		{
+            "path" : "pages/careworker/rating",
+            "style" : {}
+        }
+    ],
+    "globalStyle" : {
+        "navigationBarTextStyle" : "black",
+        "navigationBarBackgroundColor" : "#F8F8F8",
+        "app-plus" : {
+            "background" : "#efeff4"
+        }
+    }
+}
