@@ -6,7 +6,7 @@
 			</view>
 			<view class="to-do">
 				<ul>
-					<li v-for="item in toDoList.slice(0,2)">
+					<li v-for="item in toDoList.slice(0,2)" :key="item.id">
 						{{item.dateTime}} {{item.person}}{{item.activity}}
 					</li>
 				</ul>
@@ -14,7 +14,7 @@
 		</view>
 		<view class="container">
 			<view class="btn-group">
-				<button class="btn-round" @click="goToPage('/pages/index/index')">
+				<button class="btn-round" @click="goToPage('/pages/nurse/appointmentList')">
 					<uni-icons type="notification" size="40" color="#fff" style="line-height: 40px;"></uni-icons>
 					<view class="btn-text">
 						预约提醒
@@ -53,11 +53,13 @@
 			return {
 				time: judgeTime(),
 				toDoList: [{
-					dateTime: "January 12,2006 22:19:35",
+					id: 1,
+					dateTime: "2023/10/27 16:25:01",
 					person: '张三',
 					activity: '预约上门护理'
 				}, {
-					dateTime: "Augest 3,2023 22:19:35",
+					id: 2,
+					dateTime: "2023/10/27 16:26:01",
 					person: '张三',
 					activity: '的营养餐注意查收'
 				}]

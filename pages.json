@@ -1,6 +1,10 @@
 {
     "pages" : [
 		{
+		    "path" : "pages/nurse/nurse",
+		    "style" : {}
+		},
+		{
 		    "path" : "pages/login/login",
 		    "style" : {}
 		},
@@ -15,10 +19,6 @@
 		
 		{
 		    "path" : "pages/event/event",
-		    "style" : {}
-		},
-		{
-		    "path" : "pages/nurse/nurse",
 		    "style" : {}
 		},
 		{
@@ -52,6 +52,20 @@
 		{
             "path" : "pages/careworker/rating",
             "style" : {}
+        },
+		{
+		    "path" : "pages/nurse/appointmentList",
+		    "style" : {
+				"navigationStyle":"custom"
+			}
+		},
+        {
+        	"path" : "pages/nurse/appointmentChat",
+        	"style" : 
+        	{
+        		"enablePullDownRefresh" : false,
+				"navigationStyle":"custom"
+        	}
         }
     ],
     "globalStyle" : {

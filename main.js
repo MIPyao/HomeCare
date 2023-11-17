@@ -11,6 +11,11 @@ const app = new Vue({
     ...App
 })
 app.$mount()
+
+ 
+import simpleNavigation from './components/navigation/simple.vue'
+Vue.component("simpleNavigation",simpleNavigation)
+
 // #endif
 
 // #ifdef VUE3

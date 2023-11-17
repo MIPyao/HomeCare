@@ -15,7 +15,7 @@
 					<!-- 自定义 header -->
 					<template v-slot:header>
 						<view class="slot-header" @click="goToPage('/pages/index/index')">
-							<image class="slot-image" src="/static/logo.png" mode="widthFix"></image>
+							<image class="slot-image" src="/static/logo.png"></image>
 						</view>
 					</template>
 					<!-- 自定义 body -->
@@ -46,7 +46,7 @@
 					<!-- 自定义 header -->
 					<template v-slot:header>
 						<view class="slot-header" @click="goToPage('/pages/qrCode/qrCode')">
-							<image class="slot-image" src="/static/logo.png" mode="widthFix"></image>
+							<image class="slot-image" src="/static/logo.png"></image>
 						</view>
 					</template>
 					<!-- 自定义 body -->
