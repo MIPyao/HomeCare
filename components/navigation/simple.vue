@@ -1,7 +1,7 @@
 <template>
 	<view class="slogan" ref="navigation">
 		<view class="back" @tap="goBack">
-			<image class="arrow-left" src="/static/arrow-left.png" />
+			<image class="arrow-left" src="/static/fanhui.png" />
 		</view>
 		<view class="title">
 			<text>{{title}}</text>
@@ -39,9 +39,8 @@
 			left: 20rpx;
 			bottom: 15rpx;
 			.arrow-left {
-				width: 30rpx;
+				width: 40rpx;
 				height: 40rpx;
-				margin-right: 8rpx;
 			}
 		}
 	

@@ -1,16 +1,12 @@
 <template>
 	<view>
-		<view class="slogan">
-			<view class="title">
-				<text>预约诊疗</text>
-			</view>
-		</view>
+		<simpleNavigation :title="'预约诊疗'"></simpleNavigation>
 		<view class="container">
 			<view class="person-info">
 				<view class="slot-header">
 					<image class="slot-image" src="/static/logo.png"></image>
 				</view>
-				<view class="slot-body" @click="goToPage('/pages/index/index')">
+				<view class="slot-body">
 					<view>
 						<text class="name">张天爱</text>
 						<text class="age">37岁</text>
@@ -19,7 +15,7 @@
 					</view>
 				</view>
 			</view>
-			<form @submit="formSubmit" @reset="formReset">
+			<form @submit="formSubmit">
 				<view class="title" style="text-align: center;">
 					详细问诊病情
 				</view>
@@ -83,7 +79,7 @@
 					</view>
 				</view>
 
-				<button form-type="submit" class="primary-btn">保存</button>
+				<button form-type="submit" class="primary-btn" @click="formSubmit">保存</button>
 			</form>
 
 		</view>
@@ -118,6 +114,9 @@
 			}
 		},
 		methods: {
+			formSubmit() {
+				
+			},
 			// 获取上传状态
 			select(e) {
 				console.log('选择文件：', e)
@@ -145,19 +144,6 @@
 		padding: 20px;
 		font-size: 14px;
 		line-height: 24px;
-	}
-
-	.slogan {
-		width: 100%;
-		height: 80px;
-		background: linear-gradient(90deg, #0061B2, #009BB7, #00B39E);
-
-		.title {
-			text-align: center;
-			font-size: 20px;
-			color: #fff;
-			line-height: 80px;
-		}
 	}
 
 	.person-info {

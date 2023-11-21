@@ -5,6 +5,30 @@
 		    "style" : {}
 		},
 		{
+		    "path" : "pages/nurse/appointmentHomemaking",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/nurse/appointmentCarework",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/consultation/chooseTime",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/consultation/consultation",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
 		    "path" : "pages/login/login",
 		    "style" : {}
 		},
@@ -12,11 +36,6 @@
 		    "path" : "pages/user/userInfo",
 		    "style" : {}
 		},
-		{
-		    "path" : "pages/consultation/consultation",
-		    "style" : {}
-		},
-		
 		{
 		    "path" : "pages/event/event",
 		    "style" : {}
@@ -35,7 +54,9 @@
 		},
 		{
 		    "path" : "pages/nurse/list",
-		    "style" : {}
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
 		},
         {
             "path" : "pages/role/role",

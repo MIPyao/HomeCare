@@ -24,7 +24,7 @@
 								<!-- 音频 -->
 								<view class="msg-text voice" v-if="item.type == 2" @tap="playVoice(item.message.voice)"
 									:style="{width: item.message.time*4 + 'px'}">
-									<image class="voice-img" src="/static/logo.png" />
+									<image class="voice-img" src="/static/shuohua(1).png" />
 									{{item.message.time}}″
 								</view>
 								<!-- 位置 -->
@@ -57,7 +57,7 @@
 								<view class="msg-text voice" v-if="item.type == 2" @tap="playVoice(item.message.voice)"
 									:style="{width: item.message.time*4 + 'px'}">
 									{{item.message.time}}″
-									<image class="voice-img" src="/static/logo.png" />
+									<image class="voice-img" src="/static/shuohua(2).png" />
 								</view>
 								<view class="msg-map" v-if="item.type == 3" @tap="openLocation(item.message)">
 									<view class="map-name">
@@ -228,11 +228,11 @@
 			covers(latitude, longitude) {
 				return [{
 					id: 1,
-					width: 16,
+					width: 24,
 					height: 24,
 					latitude: latitude,
 					longitude: longitude,
-					iconPath: '/static/location.png'
+					iconPath: '/static/dituweizhi.png'
 				}]
 			},
 			//设置图片大小
@@ -320,20 +320,6 @@
 		line-height: 24px;
 	}
 
-	.slogan {
-		width: 100%;
-		height: 80px;
-		background: linear-gradient(90deg, #0061B2, #009BB7, #00B39E);
-		position: relative;
-
-		.title {
-			text-align: center;
-			font-size: 20px;
-			color: #fff;
-			line-height: 80px;
-		}
-	}
-
 	.avatar-row {
 		display: flex;
 		line-height: 40px;
@@ -397,7 +383,7 @@
 								max-width: 400rpx;
 
 								.voice-img {
-									width: 28rpx;
+									width: 36rpx;
 									height: 36rpx;
 									vertical-align: text-top;
 								}
@@ -537,7 +523,6 @@
 						text-align: right;
 
 						.voice-img {
-							transform: rotate(180deg);
 							margin-left: 16rpx;
 						}
 					}

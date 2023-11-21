@@ -3,40 +3,40 @@
 		<view class="submit">
 			<view class="submit-chat">
 				<view v-if="activeType == 'text'" class="btn-img" @tap="toggleRecords">
-					<image class="btn-image" src="../../static/logo.png" />
+					<image class="btn-image" src="../../static/yuyin.png" />
 				</view>
 				<view v-if="activeType == 'record'" class="btn-img" @tap="toggleRecords">
-					<image class="btn-image" src="../../static/logo.png" />
+					<image class="btn-image" src="../../static/jianpan.png" />
 				</view>
 				<textarea v-show="activeType == 'text'" v-model="msg" class="text btn" auto-height="true" :cursor-spacing="60" @input="handleTypeIn" @focus="focusInput"></textarea>
 				<view v-show="activeType == 'record'" class="record btn" @touchstart="handleTouchStart" @touchend="handleTouchEnd" @touchmove="handleTouchMove">按住说话</view>
 				<view class="btn-img" @tap="handleToggleTools">
-					<image class="btn-image" src="../../static/logo.png" />
+					<image class="btn-image" src="../../static/tianjia.png" />
 				</view>
 			</view>
 			<view class="tools" v-show="showTools">
 				<view class="tools-group">
-					<image class="tools-btn" src="../../static/logo.png" @tap="album" />
+					<image class="tools-btn" src="../../static/zhaopian.png" @tap="album" />
 					<view class="btn-title">照片</view>
 				</view>
 				<view class="tools-group">
-					<image class="tools-btn" src="../../static/logo.png" @tap="camera" />
+					<image class="tools-btn" src="../../static/paishe.png" @tap="camera" />
 					<view class="btn-title">拍摄</view>
 				</view>
 				<view class="tools-group">
-					<image class="tools-btn" src="../../static/logo.png" @tap="chooseLocation"/>
+					<image class="tools-btn" src="../../static/weizhi.png" @tap="chooseLocation"/>
 					<view class="btn-title">位置</view>
 				</view>
 				<view class="tools-group">
-					<image class="tools-btn" src="../../static/logo.png" @tap="goToPage('/pages/index/index')" />
+					<image class="tools-btn" src="../../static/yuyuehuli.png" @tap="goToPage('/pages/nurse/appointmentCarework')" />
 					<view class="btn-title">预约护理</view>
 				</view>
 				<view class="tools-group">
-					<image class="tools-btn" src="../../static/logo.png" @tap="goToPage('/pages/index/index')" />
+					<image class="tools-btn" src="../../static/yuyuezhenliao.png" @tap="goToPage('/pages/consultation/chooseTime')" />
 					<view class="btn-title">预约诊疗</view>
 				</view>
 				<view class="tools-group">
-					<image class="tools-btn" src="../../static/logo.png" @tap="goToPage('/pages/index/index')"/>
+					<image class="tools-btn" src="../../static/yuyuejiazheng.png" @tap="goToPage('/pages/nurse/appointmentHomemaking')"/>
 					<view class="btn-title">预约家政</view>
 				</view>
 			</view>
