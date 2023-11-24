@@ -79,9 +79,15 @@
 					</view>
 				</view>
 
-				<button form-type="submit" class="primary-btn" @click="formSubmit">保存</button>
+				<button form-type="submit" class="primary-btn">保存</button>
 			</form>
 
+		</view>
+		<view>
+			<!-- 提示信息弹窗 -->
+			<uni-popup ref="message" type="center">
+				<uni-popup-message :type="msgType" :message="messageText" :duration="2000"></uni-popup-message>
+			</uni-popup>
 		</view>
 	</view>
 </template>
@@ -90,6 +96,8 @@
 	export default {
 		data() {
 			return {
+				msgType: 'success',
+				messageText: '',
 				imageStyles: {
 					"height": 60, // 边框高度
 					"width": 60, // 边框宽度
@@ -115,7 +123,9 @@
 		},
 		methods: {
 			formSubmit() {
-				
+				this.msgType = 'success'
+				this.messageText = '提交成功'
+				this.$refs.message.open();
 			},
 			// 获取上传状态
 			select(e) {

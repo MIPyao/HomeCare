@@ -1,10 +1,6 @@
 <template>
 	<view>
-		<view class="slogan">
-			<view class="title">
-				<text>待处理事件</text>
-			</view>
-		</view>
+		<simpleNavigation :title="'待处理事件'"></simpleNavigation>
 		<view class="container">
 			<view class="person-info">
 				<view class="slot-header">
@@ -33,6 +29,7 @@
 					</li>
 					<li>
 						<span class="list-key">状态：</span>
+						<span class="list-value" v-if="item.status === 2">复诊</span>
 						<span class="list-value" v-if="item.status === 1">已完成</span>
 						<span class="list-value" v-if="item.status === 0">待完成</span>
 					</li>
@@ -76,6 +73,22 @@
 						time: '2023年3月11日14:00',
 						nurse: '赵护士',
 						doctor: '李大夫'
+					},
+					{
+						id: 3,
+						name: '针灸治疗',
+						status: 2,
+						time: '2023年3月11日14:00',
+						nurse: '赵护士',
+						doctor: '李大夫'
+					},
+					{
+						id: 4,
+						name: '复诊开方',
+						status: 2,
+						time: '2023年3月11日14:00',
+						nurse: '赵护士',
+						doctor: '李大夫'
 					}
 				]
 			}
@@ -98,19 +111,6 @@
 		padding: 20px;
 		font-size: 14px;
 		line-height: 24px;
-	}
-
-	.slogan {
-		width: 100%;
-		height: 80px;
-		background: linear-gradient(90deg, #0061B2, #009BB7, #00B39E);
-
-		.title {
-			text-align: center;
-			font-size: 20px;
-			color: #fff;
-			line-height: 80px;
-		}
 	}
 
 	.person-info {

@@ -27,15 +27,19 @@
 					<image class="tools-btn" src="../../static/weizhi.png" @tap="chooseLocation"/>
 					<view class="btn-title">位置</view>
 				</view>
-				<view class="tools-group">
+				<view class="tools-group" v-if="role === 'doctor'">
+					<image class="tools-btn" src="../../static/yuyuezhenliao.png" @tap="goToPage('/pages/doctor/prescribe')" />
+					<view class="btn-title">开具处方</view>
+				</view>
+				<view class="tools-group" v-if="role === 'nurse'">
 					<image class="tools-btn" src="../../static/yuyuehuli.png" @tap="goToPage('/pages/nurse/appointmentCarework')" />
 					<view class="btn-title">预约护理</view>
 				</view>
-				<view class="tools-group">
+				<view class="tools-group" v-if="role === 'nurse'">
 					<image class="tools-btn" src="../../static/yuyuezhenliao.png" @tap="goToPage('/pages/consultation/chooseTime')" />
 					<view class="btn-title">预约诊疗</view>
 				</view>
-				<view class="tools-group">
+				<view class="tools-group" v-if="role === 'nurse'">
 					<image class="tools-btn" src="../../static/yuyuejiazheng.png" @tap="goToPage('/pages/nurse/appointmentHomemaking')"/>
 					<view class="btn-title">预约家政</view>
 				</view>
@@ -66,7 +70,8 @@
 				showVoiceMask: false,
 				timer: null,
 				voiceDuration: 1,
-				cursorY: null
+				cursorY: null,
+				role: 'nurse',//nurse，doctor, patent功能不同
 			}
 		},
 		methods: {

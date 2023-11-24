@@ -10,13 +10,13 @@
 				<uni-list-item>
 					<!-- 自定义 header -->
 					<template v-slot:header>
-						<view class="slot-header" @click="goToPage('/pages/index/index')">
+						<view class="slot-header" @click="goQrCode(1)">
 							<image class="slot-image" src="/static/logo.png"></image>
 						</view>
 					</template>
 					<!-- 自定义 body -->
 					<template v-slot:body>
-						<view class="slot-body" @click="goToPage('/pages/index/index')">
+						<view class="slot-body" @click="goQrCode(1)">
 							<view>
 								<text class="name">张天爱</text>
 								<text class="age">37岁</text>
@@ -41,13 +41,13 @@
 				<uni-list-item>
 					<!-- 自定义 header -->
 					<template v-slot:header>
-						<view class="slot-header" @click="goToPage('/pages/qrCode/qrCode')">
+						<view class="slot-header" @click="goQrCode(2)">
 							<image class="slot-image" src="/static/logo.png"></image>
 						</view>
 					</template>
 					<!-- 自定义 body -->
 					<template v-slot:body>
-						<view class="slot-body" @click="goToPage('/pages/qrCode/qrCode')">
+						<view class="slot-body" @click="goQrCode(2)">
 							<view>
 								<text class="name">张天爱</text>
 								<text class="age">37岁</text>
@@ -112,11 +112,9 @@
 					}
 				});
 			},
-			goToPage(page) {
-				 
-
+			goQrCode(id) {
 				uni.navigateTo({
-					url: page +'?title=开始护理'
+					url: '/pages/qrCode/qrCode?title=开始护理&type=carework&id='+id
 				})
 			}
 		},

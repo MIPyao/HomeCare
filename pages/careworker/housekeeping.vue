@@ -1,10 +1,6 @@
 <template>
 	<view>
-		<view class="slogan">
-			<view class="title">
-				<text>家政工作</text>
-			</view>
-		</view>
+		<simpleNavigation :title="'家政工作'"></simpleNavigation>
 		<view class="container">
 			<view class="select-row">
 				<uni-data-select v-model="value" placeholder="请选择您要筛选的患者或者事件类型" :localdata="range"
@@ -104,19 +100,6 @@
 		padding: 20px;
 		font-size: 14px;
 		line-height: 24px;
-	}
-
-	.slogan {
-		width: 100%;
-		height: 80px;
-		background: linear-gradient(90deg, #0061B2, #009BB7, #00B39E);
-
-		.title {
-			text-align: center;
-			font-size: 20px;
-			color: #fff;
-			line-height: 80px;
-		}
 	}
 
 	.select-row {

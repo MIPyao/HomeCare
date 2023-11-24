@@ -1,17 +1,71 @@
 {
     "pages" : [
 		{
+		    "path" : "pages/careworker/careworker",
+		    "style" : {}
+		},
+		{
+		    "path" : "pages/patent/patent",
+		    "style" : {}
+		},
+		{
 		    "path" : "pages/nurse/nurse",
 		    "style" : {}
 		},
 		{
-		    "path" : "pages/nurse/appointmentHomemaking",
+		    "path" : "pages/doctor/doctor",
+		    "style" : {}
+		},
+		{
+		    "path" : "pages/patent/myService",
 		    "style" : {
 		    	"navigationStyle":"custom"
 		    }
 		},
 		{
-		    "path" : "pages/nurse/appointmentCarework",
+		    "path" : "pages/patent/myQrCode",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/patent/rating",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/nurse/deliverySupervision",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/doctor/choosePharmacy",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/doctor/prescribe",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/doctor/patentInfo",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/doctor/visitDiagnosis",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/doctor/consulationList",
 		    "style" : {
 		    	"navigationStyle":"custom"
 		    }
@@ -37,23 +91,13 @@
 		    "style" : {}
 		},
 		{
-		    "path" : "pages/event/event",
-		    "style" : {}
-		},
-		{
-		    "path" : "pages/careworker/careworker",
-		    "style" : {}
-		},
-		{
 		    "path" : "pages/careworker/housekeeping",
-		    "style" : {}
+			"style" : {
+				"navigationStyle":"custom"
+			}
 		},
 		{
 		    "path" : "pages/careworker/deliver",
-		    "style" : {}
-		},
-		{
-		    "path" : "pages/nurse/list",
 		    "style" : {
 		    	"navigationStyle":"custom"
 		    }
@@ -68,12 +112,40 @@
         },
 		{
 		    "path" : "pages/qrCode/qrCode",
-		    "style" : {}
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/event/event",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
 		},
 		{
             "path" : "pages/careworker/rating",
-            "style" : {}
+            "style" : {
+            	"navigationStyle":"custom"
+            }
         },
+		{
+		    "path" : "pages/nurse/appointmentHomemaking",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/nurse/appointmentCarework",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/nurse/list",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
 		{
 		    "path" : "pages/nurse/appointmentList",
 		    "style" : {
@@ -81,7 +153,7 @@
 			}
 		},
         {
-        	"path" : "pages/nurse/appointmentChat",
+        	"path" : "pages/chat/chat",
         	"style" : 
         	{
         		"enablePullDownRefresh" : false,

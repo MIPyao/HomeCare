@@ -5,7 +5,7 @@
 			<view class="container">
 				<view class="avatar-row">
 					<image class="slot-image" src="/static/logo.png" />
-					西苑社区{{name}}正在跟您沟通
+					{{name}}正在跟您沟通
 				</view>
 				<view class="chat-main" :style="{paddingBottom: chatKeyboardHeight + 'px'}">
 					<view class="loading" v-if="showLoading">

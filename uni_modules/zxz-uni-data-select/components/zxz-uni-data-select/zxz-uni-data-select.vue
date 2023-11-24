@@ -406,7 +406,7 @@
 						if (this.filterable) {
 							this.filterInput = item[this.dataKey]
 						}
-						this.emit(item[this.dataValue])
+						this.emit(item[this.dataValue],item)
 					}
 				}
 			},
@@ -423,7 +423,7 @@
 					this.emit(this.current)
 				}
 			},
-			emit(val) {
+			emit(val,item=null) {
 				if (this.multiple) {
 					this.$emit('input', this.currentArr)
 					this.$emit('update:modelValue', this.currentArr)
@@ -433,6 +433,10 @@
 				}
 				if (this.collection) {
 					this.setCache(val);
+				}
+				if(item){
+					this.$emit('change', item)
+					return
 				}
 				this.$emit('change', val)
 			},

@@ -1,10 +1,6 @@
 <template>
 	<view>
-		<view class="slogan">
-			<view class="title">
-				<text>工作考核</text>
-			</view>
-		</view>
+		<simpleNavigation :title="'工作考核'"></simpleNavigation>
 		<view class="container">
 			<view class="person-info">
 				<view class="slot-header">
@@ -58,19 +54,6 @@
 		padding: 20px;
 		font-size: 14px;
 		line-height: 24px;
-	}
-
-	.slogan {
-		width: 100%;
-		height: 80px;
-		background: linear-gradient(90deg, #0061B2, #009BB7, #00B39E);
-
-		.title {
-			text-align: center;
-			font-size: 20px;
-			color: #fff;
-			line-height: 80px;
-		}
 	}
 	
 	.person-info {

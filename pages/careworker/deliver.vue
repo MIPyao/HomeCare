@@ -1,10 +1,6 @@
 <template>
 	<view>
-		<view class="slogan">
-			<view class="title">
-				<text>配送工作</text>
-			</view>
-		</view>
+		<simpleNavigation :title="'配送工作'"></simpleNavigation>
 		<view class="container">
 			<view class="select-row">
 				<uni-data-select v-model="value" placeholder="请选择您要筛选的患者或者事件类型" :localdata="range"
@@ -78,7 +74,7 @@
 								<text class="address">海淀西苑社区</text>
 							</view>
 							<view>
-								<uni-tag :circle="true" text="未送达" type="error"/>
+								<uni-tag :circle="true" text="未送达" type="waring"/>
 								<text class="time">3月11日 14:00</text>
 								<text class="work">李大夫方剂送药</text>
 							</view>
@@ -129,19 +125,6 @@
 		padding: 20px;
 		font-size: 14px;
 		line-height: 24px;
-	}
-
-	.slogan {
-		width: 100%;
-		height: 80px;
-		background: linear-gradient(90deg, #0061B2, #009BB7, #00B39E);
-
-		.title {
-			text-align: center;
-			font-size: 20px;
-			color: #fff;
-			line-height: 80px;
-		}
 	}
 
 	.select-row {

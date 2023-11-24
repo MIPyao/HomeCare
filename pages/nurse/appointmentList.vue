@@ -25,7 +25,7 @@
 		methods: {
 			goToChat(id,name) {
 				uni.navigateTo({
-					url: '/pages/nurse/appointmentChat?id=' + id +'&name=' + name
+					url: '/pages/chat/chat?id=' + id +'&name=' + name
 				})
 			}
 		}

@@ -26,7 +26,7 @@
 						护理列表
 					</view>
 				</button>
-				<button class="btn-round" @click="goToPage('/pages/index/index')">
+				<button class="btn-round" @click="goToPage('/pages/nurse/deliverySupervision')">
 					<uni-icons type="cart" size="40" color="#fff" style="line-height: 40px;"></uni-icons>
 					<view class="btn-text">
 						配送监督
