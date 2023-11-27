@@ -10,8 +10,7 @@
 		},
 		{
 		    "path" : "pages/nurse/nurse",
-		    "style" : {}
-		},
+		    "style" : {}		},
 		{
 		    "path" : "pages/doctor/doctor",
 		    "style" : {}

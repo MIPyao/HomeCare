@@ -34,10 +34,10 @@
 					success: (res) => {
 						// res中包含二维码中的信息，其中就有网络链接
 						// 使用navigateTo跳转，并且携带参数，参数为二维码中的链接
-						console.log(res.result)
+						let data = JSON.parse(res.result);
 						uni.navigateTo({
 							// 这里注意，此地址只是自己提前写好的，并且路径前面一定要加/
-							url: `/pages/event/event?uid=${res.result}&type=` + this.type
+							url: `/pages/event/event?uid=${data.id}&type=` + this.type
 						})
 					}
 				})

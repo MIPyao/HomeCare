@@ -6,7 +6,7 @@
 				<image class="avatar" src="/static/logo.png"></image>
 			</view>
 			<view class="qrCode">
-				<uv-qrcode ref="qrcode" :value="userData.toString()"></uv-qrcode>
+				<uv-qrcode ref="qrcode" :value="JSON.stringify(userData)"></uv-qrcode>
 			</view>
 			<view class="name">
 				患者姓名
