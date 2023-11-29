@@ -1,6 +1,12 @@
 {
     "pages" : [
 		{
+		    "path" : "pages/login/login",
+		    "style" : {
+				"navigationBarHidden": true
+			}
+		},
+		{
 		    "path" : "pages/careworker/careworker",
 		    "style" : {}
 		},
@@ -10,7 +16,8 @@
 		},
 		{
 		    "path" : "pages/nurse/nurse",
-		    "style" : {}		},
+		    "style" : {}		
+		},
 		{
 		    "path" : "pages/doctor/doctor",
 		    "style" : {}
@@ -82,10 +89,6 @@
 		    }
 		},
 		{
-		    "path" : "pages/login/login",
-		    "style" : {}
-		},
-		{
 		    "path" : "pages/user/userInfo",
 		    "style" : {}
 		},
@@ -103,7 +106,9 @@
 		},
         {
             "path" : "pages/role/role",
-            "style" : {}
+            "style" : {
+            	"navigationBarHidden": true
+            }
         },
         {
             "path" : "pages/index/index",

@@ -1,7 +1,7 @@
 {
     "name" : "HomeCare",
-    "appid" : "",
-    "description" : "",
+    "appid" : "__UNI__1982F98",
+    "description" : "护理小程序",
     "versionName" : "1.0.0",
     "versionCode" : "100",
     "transformPx" : false,

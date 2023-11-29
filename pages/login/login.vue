@@ -24,33 +24,74 @@
 				</view>
 			</view>
 		</view>
+		<btnlogin :zheshow='zheshow' />
 	</view>
 </template>
 
 <script>
+	import btnlogin from '@/components/butlogin/butlogin';
 	export default {
+		components:{
+			btnlogin
+		},
 		data() {
 			return {
 				formData: {
 					username: '',
 					password: ''
 				},
+				zheshow:false, // 控制弹窗显示隐藏
 			}
 		},
 		onReady() {
-		
+
 		},
 		methods: {
-			wechatLogin() {
-				uni.login({
-				    provider: 'weixin',
-				    success: (res) => {
-				        console.log(res)
-				    },
-					fail: err => {
-						console.log(JSON.stringify(err));
+			login_zheshow(){
+				this.zheshow = !this.zheshow
+			},
+			loset(Logon_Credentials){
+				console.log(Logon_Credentials,'登录信息')
+				uni.request({
+					url: '/registByWechat', //仅为示例，并非真实接口地址。
+					data: Logon_Credentials,
+					success: (res) => {
+						//注册成功
+						console.log(res)
 					}
 				});
+			},
+			wechatLogin() {
+				uni.getUserInfo({
+					desc: '登录的数据',
+					success: (res) => {
+						console.log(res, '返回的用户信息')
+						uni.login({
+							provider: 'weixin',
+							success: (res) => {
+								console.log(res, '拿到微信临时凭证code')
+								let params = {
+									code: res.code
+								}
+								// 客户端成功获取授权临时票据（code）,向业务服务器发起登录请求。
+								uni.request({
+									url: '/loginByWeixin', //仅为示例，并非真实接口地址。
+									data: params,
+									success: (res) => {
+										//获得token完成登录
+										uni.setStorageSync('token', res.token)
+										//如果是刚注册
+										this.login_zheshow();
+									}
+								});
+							},
+							fail: err => {
+								console.log(JSON.stringify(err));
+							}
+						});
+					}
+				})
+
 			},
 			formSubmit: function(e) {
 				console.log('form发生了submit事件，携带数据为：' + JSON.stringify(e.detail.value))
@@ -59,6 +100,9 @@
 					content: '表单数据内容：' + JSON.stringify(formdata),
 					showCancel: false
 				});
+				uni.reLaunch({
+					url: '/pages/role/role'
+				})
 			},
 		}
 	}
@@ -93,7 +137,7 @@
 	.uni-form-item {
 		margin-top: 10px;
 	}
-	
+
 	.bottom-btn {
 		background-color: #07C160;
 		color: #fff;

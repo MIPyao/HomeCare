@@ -10,7 +10,7 @@
 				<text>用户选择</text>
 				<view>
 					<view class="uni-btn-v">
-						<button v-for="item in roleList" :key="roleList.value" class="primary-btn" @click="handleClick(item.value)" >{{item.name}}</button>
+						<button v-for="item in roleList" :key="item.value" class="primary-btn" @click="handleClick(item.value)" >{{item.name}}</button>
 					</view>
 				</view>
 			</view>
@@ -24,26 +24,34 @@
 			return {
 				roleList: [{
 					name: "患者用户",
-					value: 1
+					value: 'patent'
 				},{
 					name: "护士用户",
-					value: 2
+					value: 'nurse'
 				},{
 					name: "医生用户",
-					value: 3
+					value: 'doctor'
+				},{
+					name: "护理员用户",
+					value: 'careworker'
 				},{
 					name: "监管用户",
-					value: 4
+					value: 'supervisor'
 				},{
 					name: "中医健康养老管理员",
-					value: 5
+					value: 'admin'
 				}]
 			}
+		},
+		onShow() {
+			uni.hideHomeButton()
 		},
 		methods: {
 			handleClick: function(role) {
 				console.log('点击事件，携带数据为：' + role)
-		
+				uni.reLaunch({
+					url: '/pages/'+ role + '/' +role
+				})
 			},
 		}
 	}

@@ -69,6 +69,9 @@
 			})
 
 		},
+		onShow() {
+			uni.hideHomeButton()
+		},
 		methods: {
 			goToPage(page) {
 				uni.navigateTo({
