@@ -1,26 +1,71 @@
 {
     "pages" : [
 		{
+		    "path" : "pages/patent/patent",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/login/userInformation",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/login/userDemand/index",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/login/userDemand/chooseCareworker",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
 		    "path" : "pages/login/login",
 		    "style" : {
-				"navigationBarHidden": true
-			}
+		    	"navigationStyle":"custom"
+		    }
 		},
 		{
 		    "path" : "pages/careworker/careworker",
-		    "style" : {}
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
 		},
-		{
-		    "path" : "pages/patent/patent",
-		    "style" : {}
-		},
+		
 		{
 		    "path" : "pages/nurse/nurse",
-		    "style" : {}		
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
 		},
 		{
 		    "path" : "pages/doctor/doctor",
-		    "style" : {}
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/supervisor/supervisor",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/supervisor/workList",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/supervisor/viewPath",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
 		},
 		{
 		    "path" : "pages/patent/myService",
@@ -107,12 +152,8 @@
         {
             "path" : "pages/role/role",
             "style" : {
-            	"navigationBarHidden": true
+            	"navigationStyle":"custom"
             }
-        },
-        {
-            "path" : "pages/index/index",
-            "style" : {}
         },
 		{
 		    "path" : "pages/qrCode/qrCode",

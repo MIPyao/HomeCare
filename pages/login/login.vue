@@ -8,7 +8,8 @@
 		<view class="container">
 			<view class="center-text">
 				<text>用户登录</text>
-				<view>
+				<button @click="wechatLogin" class="bottom-btn" type="success">微信授权登录</button>
+				<!-- <view>
 					<form @submit="formSubmit">
 						<view class="uni-form-item">
 							<uni-easyinput type="text" v-model="formData.username" placeholder="电话号码/用户名/邮箱" />
@@ -19,9 +20,9 @@
 						<view class="uni-btn-v">
 							<button form-type="submit" class="primary-btn">登&nbsp;&nbsp;录</button>
 						</view>
-						<button @click="wechatLogin" class="bottom-btn" type="success">微信授权登录</button>
+
 					</form>
-				</view>
+				</view> -->
 			</view>
 		</view>
 		<btnlogin :zheshow='zheshow' />
@@ -58,8 +59,13 @@
 					success: (res) => {
 						//注册成功
 						console.log(res)
+						uni.reLaunch({
+							url: '/pages/role/role'
+						})
 					}
 				});
+				
+				
 			},
 			wechatLogin() {
 				uni.getUserInfo({
@@ -93,17 +99,15 @@
 				})
 
 			},
-			formSubmit: function(e) {
-				console.log('form发生了submit事件，携带数据为：' + JSON.stringify(e.detail.value))
-				var formdata = e.detail.value
-				uni.showModal({
-					content: '表单数据内容：' + JSON.stringify(formdata),
-					showCancel: false
-				});
-				uni.reLaunch({
-					url: '/pages/role/role'
-				})
-			},
+			// formSubmit: function(e) {
+			// 	console.log('form发生了submit事件，携带数据为：' + JSON.stringify(e.detail.value))
+			// 	var formdata = e.detail.value
+			// 	uni.showModal({
+			// 		content: '表单数据内容：' + JSON.stringify(formdata),
+			// 		showCancel: false
+			// 	});
+				
+			// },
 		}
 	}
 </script>
@@ -139,6 +143,7 @@
 	}
 
 	.bottom-btn {
+		margin-top: 20px;
 		background-color: #07C160;
 		color: #fff;
 	}

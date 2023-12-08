@@ -366,6 +366,8 @@
 					
 					.checklist-box {
 						height: 40px;
+						margin: 0;
+						margin-right: 25px;
 					}
 				}
 				

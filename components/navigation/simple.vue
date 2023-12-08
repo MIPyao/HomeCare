@@ -33,7 +33,7 @@
 		height: 175rpx;
 		background: linear-gradient(90deg, #0061B2, #009BB7, #00B39E);
 		position: relative;
-		
+		z-index: 1002;
 		.back {
 			position: absolute;
 			left: 20rpx;

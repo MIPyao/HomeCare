@@ -97,7 +97,7 @@
 	.slogan {
 		width: 100%;
 		background: linear-gradient(90deg, #0061B2, #009BB7, #00B39E);
-		padding: 30px;
+		padding: 100rpx 40rpx 40rpx;
 		box-sizing: border-box;
 		.hello {
 			color: #fff;

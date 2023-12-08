@@ -3,13 +3,13 @@
 		<simpleNavigation :title="'我的二维码'"></simpleNavigation>
 		<view class="container">
 			<view class="avatar-row">
-				<image class="avatar" src="/static/logo.png"></image>
+				<image class="avatar" :src="userData.avatar"></image>
 			</view>
 			<view class="qrCode">
 				<uv-qrcode ref="qrcode" :value="JSON.stringify(userData)"></uv-qrcode>
 			</view>
 			<view class="name">
-				患者姓名
+				{{userData.name}}
 			</view>
 		</view>
 	</view>
@@ -19,14 +19,15 @@
 	export default {
 		data() {
 			return {
-				userData: {
-					id: 1,
-					name: '张女士'
-				}
+			}
+		},
+		computed: {
+			userData() {
+				return this.$store.state
 			}
 		},
 		methods: {
-			
+
 		}
 	}
 </script>
@@ -47,18 +48,19 @@
 			border-radius: 50%;
 		}
 	}
-	
+
 	.qrCode {
 		margin: 20rpx 0;
 		text-align: center;
+
 		/deep/.uqrcode {
 			display: inline-block;
 		}
 	}
+
 	.name {
 		color: #000;
 		font-size: 36rpx;
 		text-align: center;
 	}
-	
 </style>
