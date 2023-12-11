@@ -3,13 +3,13 @@
 		<simpleNavigation :title="'我的二维码'"></simpleNavigation>
 		<view class="container">
 			<view class="avatar-row">
-				<image class="avatar" :src="userData.avatar"></image>
+				<image class="avatar" :src="avatar"></image>
 			</view>
 			<view class="qrCode">
-				<uv-qrcode ref="qrcode" :value="JSON.stringify(userData)"></uv-qrcode>
+				<uv-qrcode ref="qrcode" :value="JSON.stringify(qrData)"></uv-qrcode>
 			</view>
 			<view class="name">
-				{{userData.name}}
+				{{name}}
 			</view>
 		</view>
 	</view>
@@ -22,8 +22,20 @@
 			}
 		},
 		computed: {
-			userData() {
-				return this.$store.state
+			id() {
+				return this.$store.state.id
+			},
+			avatar() {
+				return this.$store.state.avatar
+			},
+			name() {
+				return this.$store.state.name
+			},
+			qrData() {
+				return {
+					id: this.$store.state.id,
+					name: this.$store.state.name
+				}
 			}
 		},
 		methods: {
