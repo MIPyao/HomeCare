@@ -1,7 +1,7 @@
 {
     "pages" : [
 		{
-		    "path" : "pages/patent/patent",
+		    "path" : "pages/login/login",
 		    "style" : {
 		    	"navigationStyle":"custom"
 		    }
@@ -25,18 +25,17 @@
 		    }
 		},
 		{
-		    "path" : "pages/login/login",
-		    "style" : {
-		    	"navigationStyle":"custom"
-		    }
-		},
-		{
 		    "path" : "pages/careworker/careworker",
 		    "style" : {
 		    	"navigationStyle":"custom"
 		    }
 		},
-		
+		{
+		    "path" : "pages/patent/patent",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
 		{
 		    "path" : "pages/nurse/nurse",
 		    "style" : {

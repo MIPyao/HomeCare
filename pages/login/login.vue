@@ -30,6 +30,7 @@
 </template>
 
 <script>
+	import * as api from '@/api/index.js'
 	import btnlogin from '@/components/butlogin/butlogin';
 	export default {
 		components:{
@@ -80,16 +81,16 @@
 									code: res.code
 								}
 								// 客户端成功获取授权临时票据（code）,向业务服务器发起登录请求。
-								uni.request({
-									url: '/loginByWeixin', //仅为示例，并非真实接口地址。
-									data: params,
-									success: (res) => {
+								api.login(params).then( res => {
+									console.log(res)
+									if(res.code === 200) {
 										//获得token完成登录
 										uni.setStorageSync('token', res.token)
+									} else if(res.code === 0) {
 										//如果是刚注册
 										this.login_zheshow();
 									}
-								});
+								})
 							},
 							fail: err => {
 								console.log(JSON.stringify(err));

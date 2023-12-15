@@ -47,7 +47,7 @@
 	import {
 		judgeDate,
 		judgeTime
-	} from "@/libs/date";
+	} from "@/utils/date";
 	export default {
 		data() {
 			return {

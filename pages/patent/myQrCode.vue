@@ -23,18 +23,18 @@
 		},
 		computed: {
 			id() {
-				return this.$store.state.id
+				return this.$store.state.userVO.id
 			},
 			avatar() {
-				return this.$store.state.avatar
+				return this.$store.state.userVO.avatar
 			},
 			name() {
-				return this.$store.state.name
+				return this.$store.state.userVO.name
 			},
 			qrData() {
 				return {
-					id: this.$store.state.id,
-					name: this.$store.state.name
+					id: this.$store.state.userVO.id,
+					name: this.$store.state.userVO.name
 				}
 			}
 		},
