@@ -31,9 +31,12 @@
 
 <script>
 	import * as api from '@/api/index.js'
+	import {
+		mapActions
+	} from 'vuex'
 	import btnlogin from '@/components/butlogin/butlogin';
 	export default {
-		components:{
+		components: {
 			btnlogin
 		},
 		data() {
@@ -42,31 +45,27 @@
 					username: '',
 					password: ''
 				},
-				zheshow:false, // 控制弹窗显示隐藏
+				zheshow: false, // 控制弹窗显示隐藏
 			}
 		},
 		onReady() {
 
 		},
 		methods: {
-			login_zheshow(){
+			...mapActions([
+				'login', "getUserInfo",
+			]),
+			login_zheshow() {
 				this.zheshow = !this.zheshow
 			},
-			loset(Logon_Credentials){
-				console.log(Logon_Credentials,'登录信息')
-				uni.request({
-					url: '/registByWechat', //仅为示例，并非真实接口地址。
-					data: Logon_Credentials,
-					success: (res) => {
-						//注册成功
-						console.log(res)
-						uni.reLaunch({
-							url: '/pages/role/role'
-						})
-					}
-				});
-				
-				
+			loset(Logon_Credentials) {
+				console.log(Logon_Credentials, '登录信息')
+				api.registByWechat(Logon_Credentials).then(res => {
+					console.log(res)
+					uni.reLaunch({
+						url: '/pages/role/role'
+					})
+				})
 			},
 			wechatLogin() {
 				uni.getUserInfo({
@@ -81,12 +80,21 @@
 									code: res.code
 								}
 								// 客户端成功获取授权临时票据（code）,向业务服务器发起登录请求。
-								api.login(params).then( res => {
+								this.login(params).then(res => {
 									console.log(res)
-									if(res.code === 200) {
+									if (res.code === 200) {
 										//获得token完成登录
-										uni.setStorageSync('token', res.token)
-									} else if(res.code === 0) {
+										uni.setStorageSync('token', res.data);
+										this.getUserInfo().then(resp => {
+											if (resp.code === 200) {
+												let role = resp.data.userVO.role;
+												uni.reLaunch({
+													url: '/pages/' + role +'/' + role
+												});
+											}
+										})
+									}
+									else if (res.code === 404) {
 										//如果是刚注册
 										this.login_zheshow();
 									}
@@ -107,7 +115,7 @@
 			// 		content: '表单数据内容：' + JSON.stringify(formdata),
 			// 		showCancel: false
 			// 	});
-				
+
 			// },
 		}
 	}

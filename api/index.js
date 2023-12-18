@@ -10,9 +10,9 @@ export const login = (data)=>{
 }
  
 //拿到当前用户信息  get请求 
-export const info = ()=>{
+export const getUserInfo = ()=>{
   return request({
-    url:'/wx-api/me/info',
+    url:'/getUserInfo',
   })
 }
 
@@ -21,5 +21,14 @@ export const info = ()=>{
 export const logout = ()=>{
   return request({
     url:'/logout',
+  })
+}
+
+//拿到当前用户信息  get请求 
+export const registByWechat = (data)=>{
+  return request({
+    url:'/registByWechat',
+	method:'post',
+	data: data
   })
 }
