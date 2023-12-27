@@ -7,6 +7,12 @@
 		    }
 		},
 		{
+		    "path" : "pages/user/userInfo",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
 		    "path" : "pages/login/userInformation",
 		    "style" : {
 		    	"navigationStyle":"custom"
@@ -25,18 +31,6 @@
 		    }
 		},
 		{
-		    "path" : "pages/careworker/careworker",
-		    "style" : {
-		    	"navigationStyle":"custom"
-		    }
-		},
-		{
-		    "path" : "pages/patent/patent",
-		    "style" : {
-		    	"navigationStyle":"custom"
-		    }
-		},
-		{
 		    "path" : "pages/nurse/nurse",
 		    "style" : {
 		    	"navigationStyle":"custom"
@@ -44,6 +38,18 @@
 		},
 		{
 		    "path" : "pages/doctor/doctor",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/careworker/careworker",
+		    "style" : {
+		    	"navigationStyle":"custom"
+		    }
+		},
+		{
+		    "path" : "pages/patent/patent",
 		    "style" : {
 		    	"navigationStyle":"custom"
 		    }
@@ -131,10 +137,6 @@
 		    "style" : {
 		    	"navigationStyle":"custom"
 		    }
-		},
-		{
-		    "path" : "pages/user/userInfo",
-		    "style" : {}
 		},
 		{
 		    "path" : "pages/careworker/housekeeping",

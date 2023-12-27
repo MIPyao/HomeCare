@@ -1,10 +1,6 @@
 <template>
 	<view>
-		<view class="slogan">
-			<view class="title">
-				<text>用户信息录入</text>
-			</view>
-		</view>
+		<simpleNavigation :title="'用户信息录入'"></simpleNavigation>
 		<view class="container">
 			<uni-forms :label-width="'80px'" :modelValue="formData">
 				<view class="choose-avatar">
@@ -73,19 +69,6 @@
 		padding: 20px;
 		font-size: 14px;
 		line-height: 24px;
-	}
-
-	.slogan {
-		width: 100%;
-		height: 80px;
-		background: linear-gradient(90deg, #0061B2, #009BB7, #00B39E);
-
-		.title {
-			text-align: center;
-			font-size: 20px;
-			color: #fff;
-			line-height: 80px;
-		}
 	}
 	
 	.choose-avatar {

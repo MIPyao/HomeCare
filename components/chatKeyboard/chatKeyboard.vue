@@ -71,8 +71,12 @@
 				timer: null,
 				voiceDuration: 1,
 				cursorY: null,
-				role: 'nurse',//nurse，doctor, patent功能不同
 			}
+		},
+		computed:{
+			role() {
+				return this.$store.state.userVO.role//nurse，doctor, patent功能不同
+			},
 		},
 		methods: {
 			goToPage(page) {
